@@ -1,4 +1,4 @@
-using System.IO;
+﻿using System.IO;
 using UnityEditor;
 using UnityEditor.Build.Reporting;
 using UnityEngine;
@@ -48,7 +48,7 @@ public static class Builder
         PlayerSettings.defaultScreenHeight = 720;
         PlayerSettings.fullScreenMode = FullScreenMode.Windowed;
         PlayerSettings.resizableWindow = true;
-        PlayerSettings.productName = "像素冒险";
+        PlayerSettings.productName = "剑与荒墟";
         PlayerSettings.companyName = "CourseWork";
         PlayerSettings.runInBackground = true;
 

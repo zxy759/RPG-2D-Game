@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 
 // 全局音效管理：挂在场景里的 Audio 物体上，跨场景不销毁
 public class AudioManager : MonoBehaviour

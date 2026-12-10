@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 
 // 定点刷怪：在若干刷新点里随机挑一个生成怪物
 // 可以被 WaveManager 接管（autoSpawn = false 时不再定时刷，只提供 SpawnOne()）
