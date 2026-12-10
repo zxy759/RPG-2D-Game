@@ -1,4 +1,4 @@
-# 像素冒险 · 2D RPG
+# 剑与荒墟 · 2D RPG
 
 一个 Unity 2D 俯视角动作 RPG 小项目：**打怪 → 加经验 → 升级 → 清波次通关**。
 
@@ -101,6 +101,7 @@ Assets/
 ## 资源来源
 
 - 美术：**Tiny Swords**（Pixel Frog，免费商用）
+- 背景音乐：**Relaxing Chiptune Music** — migfus20（[OpenGameArt](https://opengameart.org/content/relaxing-chiptune-music-0)，CC BY 4.0）
 - 音效：项目内程序生成（可替换 `Assets/Audio/*.wav`）
 - 字体：SimHei（仅用于课程作业，公开发布请替换为开源字体）
 
