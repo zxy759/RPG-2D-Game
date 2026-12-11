@@ -1,10 +1,6 @@
-﻿using System.Collections;
-using System.Collections.Generic;
-using System.Runtime.CompilerServices;
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
-
 
 public class ExpManager : MonoBehaviour
 {
@@ -25,13 +21,6 @@ public class ExpManager : MonoBehaviour
     private void OnDisable()
     {
         EnemyHealth.OnMonsterDefeated -= GainExperience;
-    }
-    private void Update()
-    {
-        if (Input.GetKeyDown(KeyCode.Return))
-        {
-            GainExperience(2);
-        }
     }
     public void GainExperience(int amount)
     {
