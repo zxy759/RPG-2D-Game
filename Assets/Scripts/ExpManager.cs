@@ -40,9 +40,16 @@ public class ExpManager : MonoBehaviour
     }   
        public void UpdateUI()
     {
-        expSlider.maxValue = expToLevel;
-        expSlider.value = currentrExp;
-        currentLevelText.text = "Level: " + level;
+        // 防御：Inspector 里引用丢了也不至于整个系统崩掉
+        if (expSlider != null)
+        {
+            expSlider.maxValue = expToLevel;
+            expSlider.value = currentrExp;
+        }
+        if (currentLevelText != null)
+        {
+            currentLevelText.text = "Level: " + level;
+        }
     }
        
   

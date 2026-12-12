@@ -1,4 +1,4 @@
-﻿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -38,5 +38,12 @@ public class EnemyHealth : MonoBehaviour
         // 以后要加死亡动画、掉落物品、音效，都写在这里
         if (destroyOnDeath) Destroy(gameObject);
         else gameObject.SetActive(false);
+    }
+
+    // 静态事件会在关闭 Domain Reload 时跨 Play 残留旧订阅，这里每次进入运行前清空
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    static void ResetStaticEvent()
+    {
+        OnMonsterDefeated = null;
     }
 }
