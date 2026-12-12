@@ -48,3 +48,6 @@ crashlytics-build.properties
 
 # ───── 字体：体积大，如需提交请删掉这一行 ─────
 # Assets/Fonts/GameFont.ttf
+
+# ───── 日志 ─────
+*.log
