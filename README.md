@@ -55,6 +55,7 @@
 | **组件化 + 依赖注入** | 脚本之间通过 Inspector 引用解耦 |
 
 > 详细代码讲解见 `Assets/Scripts/代码讲解.md`（含 35+ 条术语的中英对照解释）。
+> 作业文档：`Docs/观察者模式总结.md`、`Docs/单例模式总结.md`。
 
 ---
 
@@ -66,6 +67,7 @@ Assets/
 │  ├─ PlayerMovement.cs     移动、朝向、击退
 │  ├─ Player_Combat.cs      攻击与判定
 │  ├─ PlayerHealth.cs       血量 + 事件
+│  ├─ HealthUI.cs           订阅血量事件，刷新 Hp 文本
 │  ├─ EnemyFollow.cs        敌人 AI
 │  ├─ Enemy_Combat.cs       敌人命中判定
 │  ├─ EnemyHealth.cs        敌人血量 + 死亡广播
